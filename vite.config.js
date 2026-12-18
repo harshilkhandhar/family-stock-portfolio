@@ -37,21 +37,6 @@ export default defineConfig({
             purpose: "any",
           },
         ],
-
-        screenshots: [
-          {
-            src: "pwa-desktop.png",
-            sizes: "1280x720",
-            type: "image/png",
-            form_factor: "wide",
-          },
-          {
-            src: "pwa-mobile.png",
-            sizes: "390x844",
-            type: "image/png",
-            form_factor: "narrow",
-          },
-        ],
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,ico,png,svg,webp}"],
